@@ -1,0 +1,32 @@
+/* Tanke, slojevite sjene. Hover, fokus i odabrana stanja imaju jaču specifičnost u ostalim datotekama. */
+:root {
+  --shadow-thin: 0 1px 2px rgba(11,35,80,.06), 0 3px 10px rgba(11,35,80,.06);
+  --shadow-soft: 0 1px 2px rgba(11,35,80,.05), 0 6px 16px rgba(11,35,80,.07), 0 18px 40px rgba(11,35,80,.05);
+  --shadow-dark: 0 1px 2px rgba(0,8,38,.25), 0 6px 18px rgba(0,8,38,.22);
+}
+
+/* Tamni uvodni dio */
+h1, .lead .eyebrow, .hero-sub, .brand-name, .down, .crumbs { text-shadow:0 1px 2px rgba(0,8,38,.35), 0 4px 18px rgba(0,8,38,.2); }
+/* text-shadow se ne smije vidjeti kroz tekst s preljevom (prozirna boja) */
+#glavni-naslov span, .hero-local h1 span { text-shadow:none; filter:drop-shadow(0 2px 8px rgba(0,8,38,.3)); }
+.nav-link { box-shadow:var(--shadow-dark), inset 0 1px 0 rgba(250,249,246,.12); }
+.nav-link:hover { box-shadow:0 8px 24px rgba(0,8,38,.35), inset 0 1px 0 rgba(250,249,246,.18); }
+.hero-cta { box-shadow:var(--shadow-dark), inset 0 1px 0 rgba(250,249,246,.2); }
+
+/* Svijetli dio */
+.section-heading h2, .prose h2, .prose h3 { text-shadow:0 1px 2px rgba(11,35,80,.1); }
+.service { box-shadow:var(--shadow-soft); }
+.service:hover { box-shadow:0 2px 4px rgba(16,79,165,.07), 0 12px 24px rgba(16,79,165,.1), 0 28px 55px rgba(16,79,165,.09); }
+.service-number { box-shadow:var(--shadow-thin), inset 0 1px 0 #FAF9F6; }
+.area-list a { box-shadow:var(--shadow-thin); transition:box-shadow .2s,transform .2s,border-color .2s; }
+.area-list a:hover { transform:translateY(-2px); box-shadow:var(--shadow-soft); }
+footer { box-shadow:0 -1px 0 rgba(250,249,246,.07), 0 -8px 28px rgba(0,8,38,.12); }
+
+/* Kontakt forma */
+.lf-badge { box-shadow:var(--shadow-dark); }
+.lf-head { box-shadow:0 1px 0 rgba(11,35,80,.08), 0 8px 22px rgba(11,35,80,.12); position:relative; }
+.lf-head h2 { text-shadow:0 2px 10px rgba(0,8,38,.35); }
+.lf-tile { box-shadow:var(--shadow-thin); }
+.lf-tile svg, .lf-check { box-shadow:0 1px 3px rgba(11,35,80,.1); }
+.lf-field input, .lf-field textarea { box-shadow:var(--shadow-thin); }
+.lf-again { box-shadow:var(--shadow-thin); }

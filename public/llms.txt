@@ -1,6 +1,6 @@
 # IstraAds
 
-> Digitalni marketing za tvrtke u Istri (Hrvatska): web stranice, SEO, GEO (optimizacija za AI pretraživanje), Google i Meta oglasi, društvene mreže, foto i video sadržaj, snimanje dronom, AI chatbotovi, aplikacije za rezervacije i Google Business profil.
+> Digitalni marketing za tvrtke u Istri (Hrvatska): web stranice, SEO, GEO (optimizacija za AI pretraživanje), Google i Meta oglasi, društvene mreže, foto i video sadržaj, AI chatbotovi, aplikacije za rezervacije i Google Business profil.
 
 ## Stranice
 - [Marketing Istra](https://istraads.com/): usluge i obrazac za besplatnu analizu

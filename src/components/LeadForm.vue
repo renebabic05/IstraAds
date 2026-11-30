@@ -11,7 +11,6 @@ const options = [
   ['Facebook i Instagram oglasi', 'M4 10v4h4l9 5V5l-9 5zM20 9v6M8 14l1 6h3'],
   ['Vođenje društvenih mreža', 'M4 5h16v11H9l-5 4zM8 9h8M8 12h5'],
   ['Video i foto sadržaj', 'M3 7h4l2-3h6l2 3h4v13H3zM12 17a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z'],
-  ['Snimanje i fotografiranje dronom', 'M9 9h6v6H9zM9 9 6 6M15 9l3-3M9 15l-3 3M15 15l3 3M3 6h6M15 6h6M3 18h6M15 18h6'],
   ['AI chatbot', 'M5 8h14v11H5zM12 8V4M9 13h.01M15 13h.01M9 16h6M2 12v3M22 12v3'],
   ['Aplikacija / online rezervacije', 'M4 6h16v15H4zM4 10h16M8 3v5M16 3v5M9 15l2 2 4-4'],
   ['Google Business profil', 'M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z'],

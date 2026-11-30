@@ -52,7 +52,7 @@ function localPage(page, { SITE, locations, croatia }, assets, motion) {
     <section class="hero hero-local">
       <div class="container">
         <header class="topbar">
-          <a class="brand" href="/" aria-label="IstraAds – početna"><span class="brand-symbol" aria-hidden="true">↗</span>IstraAds</a>
+          <a class="brand" href="/" aria-label="IstraAds – početna"><img class="brand-logo" src="/logo.webp" alt="" width="88" height="88"><span class="brand-name">IstraAds</span></a>
           <a class="nav-link" href="/#kontakt">Pošaljite upit</a>
         </header>
         <div class="lead">
@@ -73,7 +73,7 @@ function localPage(page, { SITE, locations, croatia }, assets, motion) {
           <h2>${esc(page.question)}</h2>
           <p>${esc(page.answer)}</p>
           <h2>Naše usluge</h2>
-          <p>IstraAds nudi izradu web stranica, SEO i GEO optimizaciju, Google, Facebook i Instagram oglase, vođenje društvenih mreža, foto i video sadržaj, snimanje dronom, AI chatbotove, aplikacije za rezervacije i uređenje Google Business profila. <a href="/#usluge">Pogledajte opis svih usluga</a>.</p>
+          <p>IstraAds nudi izradu web stranica, SEO i GEO optimizaciju, Google, Facebook i Instagram oglase, vođenje društvenih mreža, foto i video sadržaj, AI chatbotove, aplikacije za rezervacije i uređenje Google Business profila. <a href="/#usluge">Pogledajte opis svih usluga</a>.</p>
           <h2>Ostala područja</h2>
           <ul class="area-list">
             <li><a href="/">Marketing Istra</a></li>

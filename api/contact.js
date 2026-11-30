@@ -9,7 +9,7 @@ const json = (obj, status = 200) => new Response(JSON.stringify(obj), {
 });
 const clean = (value) => typeof value === 'string' ? value.trim() : '';
 const SERVICE_OPTIONS = new Set([
-  'Snimanje i fotografiranje dronom', 'Izrada web stranice', 'SEO optimizacija', 'GEO optimizacija', 'Facebook i Instagram oglasi',
+  'Izrada web stranice', 'SEO optimizacija', 'GEO optimizacija', 'Facebook i Instagram oglasi',
   'Google oglasi', 'Vođenje društvenih mreža', 'Video i foto sadržaj',
   'AI chatbot', 'Aplikacija / online rezervacije', 'Google Business profil',
   'Više usluga / Nisam siguran', 'Nisam siguran – predložite mi'
