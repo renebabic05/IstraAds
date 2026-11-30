@@ -19,7 +19,7 @@ export function reveal() {
     }
   }, { threshold: 0, rootMargin: '0px 0px -40px 0px' })
 
-  for (const el of document.querySelectorAll('.services .section-heading, .service, .mini-cta, .prose > *')) {
+  for (const el of document.querySelectorAll('.services .section-heading, .service, .mini-cta, .step, .prose > *, .footer-grid > *')) {
     if (el.getBoundingClientRect().top < window.innerHeight) continue
     el.style.opacity = '0'
     observer.observe(el)

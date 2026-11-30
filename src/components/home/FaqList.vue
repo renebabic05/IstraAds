@@ -1,11 +1,17 @@
+<script setup>
+import { inject } from 'vue'
+
+// <details> radi i bez JavaScripta, a odgovori ostaju u HTML-u za tražilice.
+const { t } = inject('content')
+</script>
+
 <template>
-  <h2>Česta pitanja</h2>
-  <h3>Koje marketinške usluge nudi IstraAds?</h3>
-  <p>Izradu web stranica, SEO i GEO optimizaciju, Google, Facebook i Instagram oglase, vođenje društvenih mreža, foto i video sadržaj, AI chatbotove, aplikacije za rezervacije i uređenje Google Business profila.</p>
-  <h3>Što je GEO optimizacija?</h3>
-  <p>GEO (Generative Engine Optimization) je prilagodba web stranice i sadržaja pretraživanju uz pomoć umjetne inteligencije, primjerice ChatGPT-u, Perplexityju i Googleovim AI pregledima. Nadovezuje se na SEO: važni su koristan i točan sadržaj, tehnički dostupna stranica i dosljedni podaci o tvrtki. Pojavljivanje u AI odgovorima ne može se jamčiti.</p>
-  <h3>Kako zatražiti analizu?</h3>
-  <p>Ispunite <a href="#kontakt">kratki obrazac</a>. Analiza je besplatna i bez obveze.</p>
-  <h3>Koja je razlika između SEO-a i oglasa?</h3>
-  <p>SEO dugoročno poboljšava vidljivost u neplaćenim rezultatima pretraživanja. Plaćeni oglasi prikazuju se dok kampanja traje i dok za nju postoji budžet.</p>
+  <h2 id="cesta-pitanja">{{ t.faq.title }}</h2>
+  <div class="faq">
+    <details v-for="n in 4" :key="n" name="faq" :open="n === 1">
+      <summary><h3>{{ t.faq['q' + n] }}</h3></summary>
+      <p v-if="n === 3">{{ t.faq.a3Before }} <a href="#kontakt">{{ t.faq.a3Link }}</a>{{ t.faq.a3After }}</p>
+      <p v-else>{{ t.faq['a' + n] }}</p>
+    </details>
+  </div>
 </template>

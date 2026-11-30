@@ -13,12 +13,21 @@
     '.cn button:focus-visible,.cn a:focus-visible{outline:3px solid #7dc3ff;outline-offset:3px}' +
     '@media (max-width:520px){.cn{flex-direction:column;align-items:stretch;gap:12px;left:10px;right:10px;bottom:10px}}'
 
+  var TEXT = {
+    hr: ['Obavijest o kolačićima', 'Bez kolačića za praćenje', 'Ne koristimo kolačiće za analitiku ni oglašavanje. U vašem pregledniku spremamo samo to da ste zatvorili ovu obavijest.', 'Saznajte više', 'U redu', '/privatnost.html'],
+    en: ['Cookie notice', 'No tracking cookies', 'We do not use cookies for analytics or advertising. The only thing we save in your browser is that you have closed this notice.', 'Learn more', 'OK', '/en/privacy.html'],
+    it: ['Informativa sui cookie', 'Nessun cookie di tracciamento', 'Non usiamo cookie di analisi né pubblicitari. Nel vostro browser salviamo solo il fatto che avete chiuso questo avviso.', 'Maggiori informazioni', 'OK', '/it/privacy.html']
+  }
+  // Jezik se čita iz <html lang>, a prije toga iz adrese (razvojni poslužitelj).
+  var path = location.pathname.match(/^\/(en|it)(\/|$)/)
+  var t = TEXT[path ? path[1] : document.documentElement.lang] || TEXT.hr
+
   var box = document.createElement('aside')
   box.className = 'cn'
-  box.setAttribute('aria-label', 'Obavijest o kolačićima')
+  box.setAttribute('aria-label', t[0])
   box.innerHTML =
-    '<p><strong>Bez kolačića za praćenje</strong>Ne koristimo kolačiće za analitiku ni oglašavanje. U vašem pregledniku spremamo samo to da ste zatvorili ovu obavijest. <a href="/privatnost.html#kolacici">Saznajte više</a></p>' +
-    '<button type="button">U redu</button>'
+    '<p><strong>' + t[1] + '</strong>' + t[2] + ' <a href="' + t[5] + '#kolacici">' + t[3] + '</a></p>' +
+    '<button type="button">' + t[4] + '</button>'
   box.querySelector('button').addEventListener('click', function () {
     try { localStorage.setItem(KEY, '1') } catch (e) {}
     box.remove()

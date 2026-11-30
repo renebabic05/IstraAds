@@ -38,6 +38,7 @@ export default {
     // Više usluga stiže kao polje; pojedinačno polje 'service' ostaje za stare otvorene stranice.
     const services = [...new Set((Array.isArray(data.services) ? data.services : [data.service]).map(clean))];
     const message = clean(data.message);
+    const language = { en: 'engleski', it: 'talijanski' }[data.lang] || 'hrvatski';
     if (!name || name.length > 100 || !email || email.length > 160 ||
         phone.length > 40 || message.length > 1500 ||
         !/^[^\s@\r\n]+@[^\s@\r\n]+\.[^\s@\r\n]+$/.test(email) ||
@@ -52,7 +53,7 @@ export default {
       return json({ error: 'Kontakt obrazac još nije konfiguriran. Pokušajte kasnije.' }, 503);
     }
 
-    const body = `Novi upit putem istraads.com\n\nIme: ${name}\nE-mail: ${email}\nTelefon: ${phone || 'Nije naveden'}\nUsluge:\n${services.map((s) => `- ${s}`).join('\n')}\n\nPoruka:\n${message || 'Nije navedena'}`;
+    const body = `Novi upit putem istraads.com\n\nJezik stranice: ${language}\nIme: ${name}\nE-mail: ${email}\nTelefon: ${phone || 'Nije naveden'}\nUsluge:\n${services.map((s) => `- ${s}`).join('\n')}\n\nPoruka:\n${message || 'Nije navedena'}`;
     try {
       const response = await fetch('https://api.resend.com/emails', {
         method: 'POST',
